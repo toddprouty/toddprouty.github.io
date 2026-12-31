@@ -2,15 +2,219 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <title>Redirecting…</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todd Prouty · Front-end web development</title>
+    <meta
+      name="description"
+      content="Freelance front-end web developer in Wisconsin. Websites, maintenance, and practical help with workflow and automation."
+    />
+    <meta name="author" content="Todd Prouty" />
+    <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161917" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://toddprouty.com/" />
 
-    <!-- Meta redirect -->
-    <meta http-equiv="refresh" content="0; url=https://bio.site/toddprouty" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Todd Prouty" />
+    <meta property="og:title" content="Todd Prouty · Front-end web development" />
+    <meta
+      property="og:description"
+      content="Freelance front-end web developer in Wisconsin. Websites, maintenance, and practical help with workflow and automation."
+    />
+    <meta property="og:url" content="https://toddprouty.com/" />
+    <meta property="og:image" content="https://toddprouty.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Todd Prouty, freelance front-end web developer"
+    />
+    <meta property="og:locale" content="en_US" />
 
-    <!-- JS fallback -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Todd Prouty · Front-end web development" />
+    <meta
+      name="twitter:description"
+      content="Freelance front-end web developer in Wisconsin. Websites, maintenance, and practical help with workflow and automation."
+    />
+    <meta name="twitter:image" content="https://toddprouty.com/og.png" />
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/newsreader-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/source-sans-3-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
     <script>
-      window.location.replace("https://bio.site/toddprouty");
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var theme =
+            stored === "light" || stored === "dark"
+              ? stored
+              : window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Todd Prouty",
+        "jobTitle": "Freelance front-end web developer",
+        "email": "mailto:todd@toddprouty.com",
+        "url": "https://toddprouty.com/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "WI",
+          "addressCountry": "US"
+        },
+        "sameAs": ["https://www.linkedin.com/in/toddprouty/"]
+      }
     </script>
   </head>
-  <body></body>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="/">Todd Prouty</a>
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-pressed="false"
+            hidden
+          >
+            Dark mode
+          </button>
+          <a
+            class="button button-small"
+            href="https://calendar.app.google/cL9z9JMmNFUGhBn47"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Book a call</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero wrap" aria-labelledby="intro-heading">
+        <p class="kicker">Freelance front-end developer</p>
+        <h1 id="intro-heading">
+          Websites, maintenance, and practical tech help.
+        </h1>
+        <p class="lede">
+          I build websites and look after them. I also help with workflow,
+          automation, and the tech problems that don't fit a neat category.
+        </p>
+        <p>
+          I'm based in Wisconsin and work remotely. I've been building for the
+          web since 1996, mostly on the front end, with a close eye on how a
+          site looks and how it feels to use.
+        </p>
+        <p class="hero-cta">
+          <a
+            class="button"
+            href="https://calendar.app.google/cL9z9JMmNFUGhBn47"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Book a call</a
+          >
+        </p>
+      </section>
+
+      <section class="services wrap" id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading">What I can help with</h2>
+
+        <article class="service">
+          <h3>Web development</h3>
+          <p>
+            New sites, redesigns, and front-end work where the details matter.
+            When a project needs a CMS, Craft is the one I reach for. I also
+            build custom web apps, including a recent React and TypeScript
+            product customizer for a SaaS client.
+          </p>
+        </article>
+
+        <article class="service">
+          <h3>Website maintenance</h3>
+          <p>
+            A site needs someone to keep it updated, fix what breaks, and
+            handle the small requests that pile up. I can take that on.
+          </p>
+        </article>
+
+        <article class="service">
+          <h3>Workflow and automation</h3>
+          <p>
+            If a routine is taking more time than it should, I can help
+            simplify it. That can mean a better process, a bit of automation,
+            or using AI where it actually saves time.
+          </p>
+        </article>
+
+        <article class="service">
+          <h3>Something else</h3>
+          <p>
+            You don't need a tidy brief. If you have a tech problem and want a
+            second set of eyes, bring it. We can figure out the next step from
+            there.
+          </p>
+        </article>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-heading">
+        <div class="wrap">
+          <h2 id="contact-heading">Ready to talk?</h2>
+          <p>
+            A short call is the simplest way to start. Tell me what you're
+            working with, and I'll tell you plainly whether I can help.
+          </p>
+          <p class="hero-cta">
+            <a
+              class="button"
+              href="https://calendar.app.google/cL9z9JMmNFUGhBn47"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Book a call</a
+            >
+          </p>
+          <p class="contact-alt">
+            Or email
+            <a href="mailto:todd@toddprouty.com">todd@toddprouty.com</a>,
+            or find me on
+            <a
+              href="https://www.linkedin.com/in/toddprouty/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Wisconsin · Working remotely</p>
+        <p>© 2026 Todd Prouty</p>
+      </div>
+    </footer>
+
+    <script src="theme.js" defer></script>
+  </body>
 </html>
